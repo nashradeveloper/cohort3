@@ -1,0 +1,3 @@
+google ka crolar hai wo automatic le leta description ko, lekin agar aap chahte hain ki aapka description google ke search results me aaye to aapko meta tag ka use karna hoga. Aap apne HTML document ke head section me meta tag add kar sakte hain jisme aap apne page ka description de sakte hain. Jaise ki:
+<meta name="description" content="Yeh mera pehla web page hai jisme maine HTML ke basic tags ka use kiya hai.">
+AI ke seo ke liye markdown use krte hain 
